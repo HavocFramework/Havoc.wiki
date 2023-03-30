@@ -21,3 +21,5 @@ If the sleep time is set to 0 and the end of working hours is reached, then the 
 This is to avoid interrupting an important task.  
 
 Importantly, the start and end time must be in 24 hours format and it will be interpreted as local to the compromised machine, meaning that is the timezone of the victim computer the one that matters, not the one belonging to the operator.
+
+To disable working hours altogether, run: `config workinghours 0`
