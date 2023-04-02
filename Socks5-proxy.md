@@ -10,4 +10,4 @@ The only authentication method supported is NOAUTH. You can proxy DNS requests, 
 To have a usable proxy, it is recommended to enter interactive mode, by running: `sleep 0`.  
 Note that this will disable any sleep obfuscation.  
 
-To remove the socks proxy, run: `socks clear`.
+To remove the socks proxy, run: `socks kill 4444`.
