@@ -10,3 +10,5 @@ To have a usable proxy, it is recommended to enter interactive mode, by running:
 Note that this will disable any sleep obfuscation.  
 
 To remove the socks proxy, run: `socks kill 1080`.
+
+It is recommended that this feature is used together with [proxychains-ng](https://github.com/rofl0r/proxychains-ng), given that it is actively maintained and it has a better implementation of `proxy_dns`. This means that you won't need to resolve computer account domain names (like _dc01.contoso.local_) from your Linux machine.
